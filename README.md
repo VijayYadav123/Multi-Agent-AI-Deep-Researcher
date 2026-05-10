@@ -235,7 +235,7 @@ Sources analysed: 18
 
 | Member | Contribution |
 |---|---|
-| Sudarshan | Architecture design, API integration planning, Query Planning agent |
+| Vijay  | Architecture design, API integration planning, Query Planning agent |
 | *(add members)* | *(add roles)* |
 | *(add members)* | *(add roles)* |
 
